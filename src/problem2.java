@@ -48,7 +48,5 @@ public class problem2 {
         System.out.printf("Heavy Fee (10%%)   : Rs %.2f%n", heavyFee);
         System.out.printf("Hazard Escort Fee : Rs %.2f%n", hazardFee);
         System.out.printf("Priority Total    : Rs %.2f%n", total);
-
-        sc.close();
     }
 }
