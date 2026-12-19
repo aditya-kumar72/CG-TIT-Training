@@ -44,9 +44,11 @@ public class problem2 {
         if (priority.equalsIgnoreCase("Yes")) {
             total = total * 1.25;
         }
-        System.out.printf("Zone Base Charge  : Rs %.2f%n", baseCharge);
-        System.out.printf("Heavy Fee (10%%)   : Rs %.2f%n", heavyFee);
-        System.out.printf("Hazard Escort Fee : Rs %.2f%n", hazardFee);
-        System.out.printf("Priority Total    : Rs %.2f%n", total);
+        System.out.printf("Zone Base Charge  : ", baseCharge);
+        System.out.printf("Heavy Fee (10%%)   : ", heavyFee);
+        System.out.printf("Hazard Escort Fee : ", hazardFee);
+        System.out.printf("Priority Total    : ", total);
+
+
     }
 }

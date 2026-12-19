@@ -11,5 +11,6 @@ public class problem3 {
         LocalDate date = LocalDate.parse(input, format);
         LocalDate nextDate = date.plusDays(1);
         System.out.println("Next Date: " + nextDate.format(format));
+
     }
 }

@@ -18,5 +18,6 @@ public class problem4 {
             angle = 360 - angle;
         }
         System.out.println("Smaller Angle: " + angle);
+
     }
 }
